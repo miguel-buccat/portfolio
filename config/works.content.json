@@ -1,0 +1,49 @@
+{
+  "title": "Best Works",
+  "introduction": "A few things imagined, explored, and brought to life.",
+  "categories": [
+    { "id": "personal", "name": "Personal Works", "icon": "sparkles", "description": "Ideas pursued out of curiosity and the joy of creating." },
+    { "id": "curricular", "name": "Curricular Works", "icon": "book", "description": "Classroom learning turned into something tangible." }
+  ],
+  "works": [
+    {
+      "id": "miguelbuccat-com",
+      "categoryId": "personal",
+      "title": "miguelbuccat.com",
+      "description": "My personal website and blog!",
+      "images": [
+        { "src": "assets/works/miguelbuccat.com/1.png", "alt": "miguelbuccat.com homepage!" },
+        { "src": "assets/works/miguelbuccat.com/2.png", "alt": "miguelbuccat.com about page!" }
+      ]
+    },
+    {
+      "id": "cherry",
+      "categoryId": "personal",
+      "title": "Cherry",
+      "description": "A web app developed to help me organize my day! It is an intuitive tool of mine to help me keep track of my tasks and responsibilites ahead of time.",
+      "images": [
+        { "src": "assets/works/cherry/1.png", "alt": "Cherry homepage!" },
+        { "src": "assets/works/cherry/2.png", "alt": "Cherry tasks page!" }
+      ]
+    },
+    {
+      "id": "knowing-myself-knowing-my-path",
+      "categoryId": "curricular",
+      "title": "Knowing myself, knowing my path",
+      "description": "Course project for IR001 - Self-Development and Goal-Setting.",
+      "images": [
+        { "src": "assets/works/knowingmyself.png", "alt": "Knowing my self, knowing my path" }
+      ]
+    },
+    {
+      "id": "miguelbuccat-com-2",
+      "categoryId": "curricular",
+      "title": "miguelbuccat.com",
+      "description": "My personal website and blog! Both a personal project and a course project for CS001 - Introduction to Computing and Web Design.",
+      "images": [
+        { "src": "assets/works/miguelbuccat.com/1.png", "alt": "miguelbuccat.com homepage!" },
+        { "src": "assets/works/miguelbuccat.com/2.png", "alt": "miguelbuccat.com about page!" }
+      ]
+    }
+  ]
+}

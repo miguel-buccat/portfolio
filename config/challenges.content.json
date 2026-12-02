@@ -1,0 +1,35 @@
+{
+  "statement": "Resilience is having a way forward when the first way fails.",
+  "introduction": "I cannot plan away every obstacle. I can prepare to recognize when I am struggling, respond with something practical, and let other people support me before a setback becomes something I carry alone.",
+  "obstacles": [
+    {
+      "title": "When I overthink the next step", "icon": "cloud", "color": "lavender",
+      "signal": "I keep comparing possibilities but avoid making a decision or showing an unfinished version.",
+      "response": "Define what is good enough for this stage, time-box the decision, and make the smallest version I can learn from.",
+      "support": "Ask a classmate, instructor, or trusted friend to help me distinguish an important risk from a fear of imperfection.",
+      "restart": "Choose one action I can finish in a focused session, then reassess using what actually happened."
+    },
+    {
+      "title": "When commitments collide", "icon": "layers", "color": "peach",
+      "signal": "I accept more responsibilities than I can give proper attention to, and rest becomes the first thing I cut.",
+      "response": "Write down the deadlines, choose the essential tasks, and renegotiate scope or timing early. Share responsibility instead of quietly trying to do everything.",
+      "support": "Talk honestly with groupmates, organization officers, or instructors about capacity and expectations.",
+      "restart": "Make a realistic plan for the next week and protect time to recover, rather than using a difficult week to justify another one."
+    },
+    {
+      "title": "When resources or experience are limited", "icon": "book", "color": "sage",
+      "signal": "A lack of time, access, or technical knowledge makes a goal feel too large to start.",
+      "response": "Separate what is essential from what is optional. Begin with the tools and learning resources available to me, and break an unfamiliar skill into smaller exercises.",
+      "support": "Ask instructors and peers about school resources, approachable references, and people who can explain the next concept.",
+      "restart": "Redefine the smallest useful outcome and give myself credit for steady practice rather than comparing my starting point with someone else's."
+    },
+    {
+      "title": "When a result disappoints me", "icon": "compass", "color": "gold",
+      "signal": "A project, grade, or opportunity does not turn out as I hoped, and I start treating the result as a judgment of my ability.",
+      "response": "Pause before reacting. Separate the outcome from my worth, review what was within my control, and identify one lesson I can use.",
+      "support": "Seek specific feedback from someone involved and talk with a trusted person when I need perspective or encouragement.",
+      "restart": "Adjust one part of the approach, set a manageable next checkpoint, and try again without expecting the disappointment to disappear first."
+    }
+  ],
+  "reflection": "I want to offer myself the patience I try to offer other people. Asking for help, resting, and changing direction can all be ways of continuing."
+}

@@ -1,0 +1,56 @@
+{
+  "statement": "Give my values a place in the way I spend my time.",
+  "introduction": "I use SMART as a way to connect long-term hopes with commitments I can actually keep. It can guide my studies, career, political organizing, and personal life. The scale may change, but I want each goal to have a clear purpose, a realistic next step, and a way to review it.",
+  "goal": "Choose meaningful priorities, turn them into manageable commitments, and follow through with regular reflection and accountability.",
+  "timeframe": "Weekly planning, monthly reviews, and a broader check-in every three months.",
+  "review": "Look at what I followed through on, what I learned, and what my commitments asked of me and others. Adjust the plan honestly when circumstances change.",
+  "criteria": [
+    {
+      "letter": "S",
+      "title": "Specific",
+      "description": "Name the change I want to make and the action I will take. A broad hope such as becoming more politically involved can become a clear commitment to join an organization, take part in its work, and agree on a responsibility I can carry."
+    },
+    {
+      "letter": "M",
+      "title": "Measurable",
+      "description": "Choose evidence that makes follow-through visible. An initial plan could include two focused learning sessions and one protected rest block each week, alongside two agreed organizing commitments each month. Review the quality of my contribution and feedback from others as well as the count."
+    },
+    {
+      "letter": "A",
+      "title": "Achievable",
+      "description": "Build the goal around the time, energy, resources, and support I actually have. Start with a manageable responsibility, allow room for rest, and agree on expectations with anyone who depends on my contribution."
+    },
+    {
+      "letter": "R",
+      "title": "Relevant",
+      "description": "Ask how the goal serves the life and society I want to help build. My studies, work, and organizing should develop my abilities, support the people around me, and deepen my capacity to contribute to collective change."
+    },
+    {
+      "letter": "T",
+      "title": "Time-bound",
+      "description": "Give each commitment a start date and a review point. Use weekly checkpoints for habits, monthly check-ins for ongoing responsibilities, and a three-month review to decide what to continue, change, or bring to a close."
+    }
+  ],
+  "checkpoints": [
+    {
+      "period": "At the start",
+      "title": "Choose & agree",
+      "description": "Choose a small number of priorities, define what follow-through looks like, and agree on responsibilities with the people involved."
+    },
+    {
+      "period": "Each week",
+      "title": "Act & make space",
+      "description": "Plan specific time for learning, organizing, and rest. Keep track of what I actually do and communicate early if I cannot meet a commitment."
+    },
+    {
+      "period": "Each month",
+      "title": "Reflect & listen",
+      "description": "Review my progress, ask for feedback where others are involved, and notice whether the routine is useful and sustainable."
+    },
+    {
+      "period": "Every three months",
+      "title": "Reassess & renew",
+      "description": "Look at the wider direction. Carry forward what matters, adjust unrealistic expectations, and choose the next set of commitments deliberately."
+    }
+  ]
+}

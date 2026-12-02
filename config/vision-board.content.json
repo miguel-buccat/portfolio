@@ -1,0 +1,49 @@
+{
+  "statement": "A life built with others, toward a future we can shape together.",
+  "introduction": "I imagine a life where political organizing, useful work, and personal happiness strengthen one another. I want to help build collective power while staying grounded in the relationships, curiosity, and care that give that work meaning.",
+  "dreams": [
+    {
+      "title": "People with the power to shape their future",
+      "description": "Be part of political organizing that helps people understand their conditions, act together, and have a meaningful say in the decisions that shape their lives.",
+      "action": "Listen, deepen my political understanding, and show up consistently.",
+      "icon": "people",
+      "color": "lavender"
+    },
+    {
+      "title": "Technology with a public purpose",
+      "description": "Build thoughtful tools that make useful knowledge, everyday tasks, and shared efforts more accessible.",
+      "action": "Let real needs guide what I learn and create.",
+      "icon": "code",
+      "color": "sage"
+    },
+    {
+      "title": "A secure, welcoming home",
+      "description": "Work toward a home where loved ones feel safe, supported, and free to imagine their own futures.",
+      "action": "Practice responsibility and make time for the people I love.",
+      "icon": "home",
+      "color": "peach"
+    },
+    {
+      "title": "A mind that keeps questioning",
+      "description": "Keep studying technology, society, history, and the experiences of people whose lives differ from my own.",
+      "action": "Make regular space for reading, discussion, and reflection.",
+      "icon": "book",
+      "color": "gold"
+    },
+    {
+      "title": "Solidarity that becomes practice",
+      "description": "Share what I know, learn from others, and help create opportunities that reach beyond my own circle.",
+      "action": "Take on a useful responsibility and follow through with care.",
+      "icon": "heart",
+      "color": "rose"
+    },
+    {
+      "title": "A life with room for joy",
+      "description": "Protect health, friendship, rest, and the small pleasures that make a life worth living and sustain a long commitment to change.",
+      "action": "Treat rest and relationships as commitments worth keeping.",
+      "icon": "sun",
+      "color": "peach"
+    }
+  ],
+  "reflection": "I want to help change the conditions that limit people’s lives, and build a life with enough care, courage, and joy to keep doing that work with others."
+}

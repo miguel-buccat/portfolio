@@ -1,0 +1,34 @@
+{
+  "statement": "Curiosity gives me a starting point. Practice gives it direction.",
+  "introduction": "My skills are still developing. I see them in three connected parts: how I manage myself, how I work with others, and how I turn ideas into something useful.",
+  "groups": [
+    {
+      "title": "Personal skills", "icon": "compass", "color": "lavender",
+      "items": [
+        { "title": "Curiosity", "description": "Looking beyond the first answer and finding connections between technology and everyday life." },
+        { "title": "Self-reflection", "description": "Examining my choices and putting my values, strengths, and limitations into words." },
+        { "title": "Initiative", "description": "Turning a personal need into a project, as I have done with my website and Cherry." }
+      ],
+      "practice": "I want to strengthen consistency and time management. I will plan three focused study sessions each week and use a short weekly reflection to notice what helped me follow through."
+    },
+    {
+      "title": "Interpersonal skills", "icon": "people", "color": "sage",
+      "items": [
+        { "title": "Empathy", "description": "Trying to understand the circumstances behind someone's actions and approaching them with kindness." },
+        { "title": "Leadership", "description": "Stepping forward when a shared objective needs direction, while making space for other people to contribute." },
+        { "title": "Communication", "description": "Sharing ideas through writing, conversation, and the experiences I have gained in student organizations." }
+      ],
+      "practice": "I want to become a more attentive listener and a clearer collaborator. In group work, I will confirm responsibilities, ask for feedback, and check my understanding before offering solutions."
+    },
+    {
+      "title": "Professional skills", "icon": "code", "color": "peach",
+      "items": [
+        { "title": "Web development", "description": "Building websites and web applications that communicate ideas or help organize daily responsibilities." },
+        { "title": "Visual communication", "description": "Exploring how layout, color, and interaction can make a digital experience easier to understand." },
+        { "title": "Problem-solving", "description": "Breaking a need into smaller parts, trying an approach, and learning from what the result reveals." }
+      ],
+      "practice": "I want stronger foundations in accessible interfaces, testing, and maintainable code. I will review one existing project each month, address a concrete usability issue, and document what I changed."
+    }
+  ],
+  "reflection": "The aim is not to collect impressive labels. It is to become more capable of doing work that matters to other people."
+}

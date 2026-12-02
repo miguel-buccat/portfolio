@@ -5,17 +5,47 @@
   "strengths": {
     "heading": "Strengths",
     "items": [
-      { "title": "Kindness", "description": "It is easy to not be kind in today's world — I choose to be kind anyway. We are all going through our own struggles, challenges, and battles that we do not let others know of — we all need kindness to be done unto us. I believe that need should be reflected in how we act towards others." },
-      { "title": "Leadership", "description": "Direction is important. Without direction, stagnation occurs and everything falls apart. I am not someone who is keen in leadership, but rather someone who merely possesses a drive to stand up — to contribute my own talents and skills, ensuring the fulfillment of an objective." },
-      { "title": "Curiosity", "description": "Curiosity drives me forward; curiosity sparks a drive within me to learn about the intricate details in life that most overlook. This enables me to possess perspectives that come from different angles and perspectives." }
+      {
+        "title": "Kindness",
+        "description": "It is easy to not be kind in today's world — I choose to be kind anyway. We are all going through our own struggles, challenges, and battles that we do not let others know of — we all need kindness to be done unto us. I believe that need should be reflected in how we act towards others.",
+        "icon": "heart",
+        "color": "sage"
+      },
+      {
+        "title": "Leadership",
+        "description": "Direction is important. Without direction, stagnation occurs and everything falls apart. I am not someone who is keen in leadership, but rather someone who merely possesses a drive to stand up — to contribute my own talents and skills, ensuring the fulfillment of an objective.",
+        "icon": "flag",
+        "color": "gold"
+      },
+      {
+        "title": "Curiosity",
+        "description": "Curiosity drives me forward; curiosity sparks a drive within me to learn about the intricate details in life that most overlook. This enables me to possess perspectives that come from different angles and perspectives.",
+        "icon": "search",
+        "color": "lavender"
+      }
     ]
   },
   "weaknesses": {
     "heading": "Weaknesses",
     "items": [
-      { "title": "TBD", "description": "TBD" },
-      { "title": "TBD", "description": "TBD" },
-      { "title": "TBD", "description": "TBD" }
+      {
+        "title": "Overthinking",
+        "description": "I can spend too much time weighing every possibility, even when the next step is already within reach. I am learning to trust thoughtful decisions without expecting certainty, and to let action teach me what reflection alone cannot.",
+        "icon": "cloud",
+        "color": "peach"
+      },
+      {
+        "title": "Taking on too much",
+        "description": "My desire to contribute can make it difficult to recognize when my plate is full. I am learning that being dependable also means setting honest limits, sharing responsibility, and giving each commitment the attention it deserves.",
+        "icon": "layers",
+        "color": "rose"
+      },
+      {
+        "title": "Asking for help",
+        "description": "I sometimes feel that I should be able to work things out on my own before reaching out. I am learning to see asking for help as an act of trust, and to give myself the same understanding I try to offer others.",
+        "icon": "hand",
+        "color": "lavender"
+      }
     ]
   }
 }

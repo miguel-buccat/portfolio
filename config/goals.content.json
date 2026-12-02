@@ -1,0 +1,42 @@
+{
+  "statement": "Build a livelihood that sustains me, and a life devoted to change.",
+  "introduction": "My Computer Science degree and technical knowledge are a means to support myself, build independence, and care for the people I love. I want that foundation to give me the freedom and stability to pursue my larger purpose: political organizing and changemaking. These horizons describe how I hope to build a sustainable livelihood around a lifelong commitment to collective change.",
+  "horizons": [
+    {
+      "period": "Next 12 months",
+      "title": "Learn, take part, and build a steady rhythm",
+      "color": "lavender",
+      "personal": "Develop a steadier rhythm for study, rest, and relationships. Make room for commitments I can sustain and be honest about my limits.",
+      "professional": "Strengthen my Computer Science foundations and build practical technical skills that can lead to a reliable livelihood. Develop habits that help me make steady progress in my degree while creating room for organizing.",
+      "nextStep": "Choose a realistic learning routine and a regular organizing commitment, then review how both fit into my week.",
+      "organizing": "Find a political or community organization whose principles I share, learn from the people doing the work, and take on consistent responsibilities. Deepen my political understanding through reading, discussion, and participation."
+    },
+    {
+      "period": "In 5 years",
+      "title": "Become capable, grounded, and dependable",
+      "color": "sage",
+      "personal": "Move toward greater independence while remaining present for my loved ones and the communities that helped me grow.",
+      "professional": "Aim to complete my Computer Science degree and establish a dependable source of income through technical work. Use that growing independence to support myself and sustain my participation in political organizing.",
+      "nextStep": "Build experience through sustained participation, seek guidance, and learn to carry responsibility without trying to carry everything alone.",
+      "organizing": "Grow into a dependable organizer who can listen, work with others, and help turn shared concerns into collective action. Keep learning how institutions and everyday conditions shape people’s lives."
+    },
+    {
+      "period": "In 10 years",
+      "title": "Help turn shared hopes into lasting change",
+      "color": "gold",
+      "personal": "Work toward a stable home and lasting relationships, with time for learning, public life, and the people who matter to me.",
+      "professional": "Build a sustainable technical career that provides financial stability and enough time and energy for organizing. Let decisions about work serve the life of political involvement and changemaking I want to sustain.",
+      "nextStep": "Keep strengthening my ability to educate, collaborate, and follow through, while remaining accountable to the people involved.",
+      "organizing": "Help sustain collective efforts for fairer access to education, public services, and dignified work. Develop the judgment to organize with care and help others build confidence and leadership."
+    },
+    {
+      "period": "In 15 years",
+      "title": "Help build something others can carry forward",
+      "color": "peach",
+      "personal": "Live with enough stability, health, and time to remain present for others and continue learning from a changing world.",
+      "professional": "Maintain a livelihood that supports my needs and the people I care about, with the flexibility to devote more of my life to organizing. Put my technical knowledge to use wherever it can strengthen the collective work I believe in.",
+      "nextStep": "Invest in people and shared capacity, and stay willing to question my own assumptions as the work develops.",
+      "organizing": "Devote a central part of my life to sustaining a democratic, accountable political organization or movement that develops new leaders and works toward structural change. Political organizing and changemaking are the purpose I want my education, livelihood, and growing independence to make possible."
+    }
+  ]
+}

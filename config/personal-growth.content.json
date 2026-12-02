@@ -1,0 +1,25 @@
+{
+  "statement": "A work in progress, with work to show.",
+  "introduction": "These projects make different parts of my development visible: expressing an identity, responding to a practical need, and thinking more deliberately about the person I want to become.",
+  "evidence": [
+    {
+      "workId": "miguelbuccat-com", "theme": "Finding a voice online",
+      "reflection": "My personal website brings writing, visual choices, and web development into one place. It gives me a way to turn how I see myself into something other people can explore.",
+      "development": "Connecting technical decisions with clear communication and personal expression.",
+      "nextStep": "Review the experience on different screen sizes and make the content and navigation easier to understand."
+    },
+    {
+      "workId": "cherry", "theme": "Turning a need into a tool",
+      "reflection": "Cherry comes from a practical need: keeping track of the tasks and responsibilities ahead of me. It shows how a familiar difficulty can become a starting point for building something useful.",
+      "development": "Translating an everyday problem into an interface, while reflecting on my own habits and priorities.",
+      "nextStep": "Notice which parts help me plan more clearly, simplify what gets in the way, and document the reasoning behind an improvement."
+    },
+    {
+      "workId": "knowing-myself-knowing-my-path", "theme": "Making reflection intentional",
+      "reflection": "This self-development and goal-setting project gives my aspirations a clearer structure. Bringing my values, abilities, and plans together makes it easier to notice whether my choices point in the same direction.",
+      "development": "Putting self-awareness into words and connecting long-term hopes with practical next steps.",
+      "nextStep": "Return to these reflections after a term or a significant experience, and record what changed instead of treating the first version as final."
+    }
+  ],
+  "reflection": "These are examples of the work itself, not a claim that growth is complete. The next version should show what I noticed, what I changed, and why."
+}
